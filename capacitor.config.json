@@ -1,0 +1,6 @@
+{
+  "appId": "com.sayadmoundir.qreverything.beta",
+  "appName": "QR EVERYTHING",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
